@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US & HK Semiconductor & AI Infrastructure",
+      "fact": "US chipmakers reported Q2 revenue gains above 25% YoY driven by enterprise AI server demand, while HK-listed tech behemoths increased CAPEX allocations for proprietary cloud and AI compute clusters.",
+      "inference": "Sustained hardware demand underpins medium-term revenue visibility for global semiconductor foundries and HK platform giants expanding AI-as-a-service offerings.",
+      "keyUncertainty": "Potential regulatory tightening on cross-border technology exports and supply chain constraints in advanced packaging."
+    },
+    {
+      "title": "Hong Kong Monetary Policy & Real Estate Sector",
+      "fact": "The HKMA kept its base rate unchanged at 5.75% following the Federal Reserve's rate pause, while HIBOR eased slightly across 1-month and 3-month tenors.",
+      "inference": "Stabilizing interbank rates provides short-term margin relief for HK-listed property developers, though high financing costs continue to weigh on new residential launches.",
+      "keyUncertainty": "Pace of upcoming Fed rate decisions and sluggish domestic consumer sentiment impacting commercial retail real estate valuations."
+    },
+    {
+      "title": "Chinese Electric Vehicle (EV) Overseas Expansion",
+      "fact": "HK-listed Chinese auto leaders disclosed record Q2 overseas export volumes, supported by new assembly and distribution agreements across Southeast Asia and Latin America.",
+      "inference": "Market share expansion outside mainland China acts as a key buffer against domestic price competition, supporting overall gross margin resilience.",
+      "keyUncertainty": "Imposition of countervailing tariffs and anti-dumping investigations in European and North American trade zones."
+    }
+  ]
+}
