@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech & AI Infrastructure",
+      "fact": "Leading US technology majors report elevated AI capital expenditures alongside strong cloud revenue acceleration, boosting major tech index momentum.",
+      "inference": "Sustained investment reinforces long-term demand across semiconductor and data center supply chains, providing positive spillovers to Asia-Pacific tech vendors.",
+      "keyUncertainty": "Monetization pace of generative AI applications and potential near-term margin compressions due to high capital intensity."
+    },
+    {
+      "title": "HK Equities & Southbound Inflows",
+      "fact": "The Hang Seng Index trends in a narrow range while Southbound net inflows via Stock Connect accelerate, favoring high-yield state-owned enterprises and large-cap internet platforms.",
+      "inference": "Southbound capital prioritizes defensive yield and low-valuation tech leaders, offering baseline liquidity support for Hong Kong equities.",
+      "keyUncertainty": "Pace of China's domestic macroeconomic sentiment recovery and potential international trade policy friction."
+    },
+    {
+      "title": "US Monetary Policy & Rate Cut Expectations",
+      "fact": "US economic releases signal decelerating inflation alongside stable employment metrics, sustaining market pricing for upcoming Federal Reserve policy easing.",
+      "inference": "Stabilizing Treasury yields ease equity risk premiums, providing liquidity tailwinds for global growth stocks across HK and US markets.",
+      "keyUncertainty": "Re-acceleration of sticky services inflation or unexpectedly hawkish Federal Reserve forward guidance."
+    }
+  ]
+}
