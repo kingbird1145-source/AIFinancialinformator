@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "HK Internet & Technology Sector Rebound",
+      "fact": "Southbound capital recorded a net inflow of HKD 4.8 billion today, driving gains in major tech equities including Tencent and Meituan following resilient quarterly revenue guidance.",
+      "inference": "Improved capital liquidity and stabilizing domestic consumption sentiment are supporting short-term valuation repair across HK-listed platform tech companies.",
+      "keyUncertainty": "Sustainability of foreign portfolio inflows amidst macro volatility and potential regulatory compliance overhead."
+    },
+    {
+      "title": "US AI Infrastructure & Semiconductor Demand",
+      "fact": "Hyperscale US cloud service providers signaled a 15% year-over-year expansion in AI hardware capex guidance ahead of peak earnings season.",
+      "inference": "Sustained capex spend reinforces growth outlooks for advanced semiconductor supply chains and high-density datacenter hardware providers.",
+      "keyUncertainty": "Upstream advanced packaging capacity bottlenecks and evolving geopolitical export restriction policies."
+    },
+    {
+      "title": "Federal Reserve Rate Cut Expectations & US Bond Yields",
+      "fact": "Latest US inflation indicators aligned with market consensus at 2.6% YoY, sustaining market expectations for an initial 25 bps FOMC benchmark rate cut.",
+      "inference": "Easing 10-year US Treasury yields are alleviating discount rate pressures on growth stocks, providing a tailwind for cross-border asset allocations.",
+      "keyUncertainty": "Uncertainty around upcoming US labor market prints and post-election fiscal policy trajectories."
+    }
+  ]
+}
