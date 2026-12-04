@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech & AI Infrastructure Expenditures",
+      "fact": "Major US technology companies reported strong quarterly revenue growth led by cloud computing services, alongside elevated capital expenditure forecasts dedicated to expanding AI infrastructure.",
+      "inference": "Short-term profit margin pressures may trigger volatility in mega-cap tech stocks, whereas upstream semiconductor and hardware supply chain vendors will likely maintain strong demand tailwinds.",
+      "keyUncertainty": "Enterprise AI adoption and monetization rates lagging behind heavy capital investments."
+    },
+    {
+      "title": "Hong Kong Internet Sector & Domestic Stimulus Expectations",
+      "fact": "The Hang Seng Index posted steady gains driven by rallies in major Chinese internet platform operators and consumer technology stocks following new policy measures aimed at expanding domestic consumption.",
+      "inference": "Capital inflows into Hong Kong equities may accelerate, particularly favoring undervalued internet leaders actively pursuing corporate share buybacks and margin improvements.",
+      "keyUncertainty": "Execution speed of domestic fiscal stimulus and potential shifts in international trade dynamics."
+    },
+    {
+      "title": "Global Macroeconomic Policy & Federal Reserve Rate Path",
+      "fact": "Recent US inflation metrics printed below consensus estimates, leading money markets to reprice higher probabilities of Federal Reserve monetary policy easing in upcoming meetings.",
+      "inference": "Yield moderation is expected to provide valuation support for interest-rate-sensitive assets, growth equities, and emerging market capital flows.",
+      "keyUncertainty": "Potential sticky core inflation segments and unexpected resilience in labor market conditions delaying monetary policy pivots."
+    }
+  ]
+}
