@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Tech & AI Hardware Supply Chain",
+      "fact": "Major US cloud hyperscalers reported continued expansion in AI infrastructure capital expenditures, boosting demand for HK and US-listed semiconductor manufacturers and optical interconnect providers.",
+      "inference": "Revenue visibility for hardware supply chain leaders remains high over the next 2-3 quarters, offering downside support for tech sector valuations.",
+      "keyUncertainty": "Risk of unexpected scaling back in end-user enterprise AI spend or tighter cross-border semiconductor trade restrictions."
+    },
+    {
+      "title": "HK Automotive & EV Sector",
+      "fact": "Leading Chinese EV makers listed in Hong Kong launched new summer promotion programs while reporting strong monthly delivery momentum.",
+      "inference": "Sales volume expansion remains intact, but persistent price competition may continue to compress gross margins for low-scale manufacturers.",
+      "keyUncertainty": "Potential margin erosion and shifting domestic consumer sentiment towards big-ticket discretionary purchases."
+    },
+    {
+      "title": "Global Macro & Fed Rate Expectations",
+      "fact": "US economic indicators showed moderating inflation alongside steady labor market data, strengthening market consensus around potential rate cuts.",
+      "inference": "Easing yield pressures are likely to enhance risk-on sentiment and improve capital inflows into HK growth equities and high-beta US equities.",
+      "keyUncertainty": "Sticky core service inflation or commodity price shocks delaying the central bank's rate trajectory."
+    }
+  ]
+}
