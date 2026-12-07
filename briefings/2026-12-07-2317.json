@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech & AI Infrastructure Spend",
+      "fact": "Major US technology companies reported sustained high capital expenditure on AI data centers alongside resilient cloud infrastructure revenue.",
+      "inference": "Upstream semiconductor suppliers and hardware integrators across US and Asian supply chains continue to benefit from robust order visibility.",
+      "keyUncertainty": "Market sensitivity to potential delays in enterprise AI revenue monetization relative to elevated capital expenditure."
+    },
+    {
+      "title": "Hong Kong Internet & Consumer Tech Sector",
+      "fact": "The Hang Seng Tech Index consolidated near key support levels as smartphone supply chain data showed a modest sequential recovery in hardware shipments.",
+      "inference": "Low sector valuations provide downside protection, but a sustained sector re-rating depends on clearer fiscal stimulus catalysts from mainland China.",
+      "keyUncertainty": "The scale and effective implementation of domestic consumption support policies."
+    },
+    {
+      "title": "US Monetary Policy & Cross-Border Liquidity",
+      "fact": "US inflation metrics aligned with target trends, reinforcing market expectations for upcoming monetary policy easing by the Federal Reserve.",
+      "inference": "Softening US Treasury yields are expected to reduce capital outflow pressure on the HKD and improve overall liquidity conditions for Hong Kong equities.",
+      "keyUncertainty": "Potential spikes in global commodity prices re-igniting short-term inflationary pressure."
+    }
+  ]
+}
