@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech Capital Expenditure & AI Infrastructure Demand",
+      "fact": "Major US tech giants reported sustained YoY capital expenditure growth exceeding 25% for AI infrastructure, driving strong earnings beats across key semiconductor supply chain vendors.",
+      "inference": "Bullish momentum continues for AI hardware manufacturers and data center power providers in US markets, supporting sustained valuation multiples.",
+      "keyUncertainty": "Potential delays in next-generation chip architecture deployments and regional power grid capacity bottlenecks."
+    },
+    {
+      "title": "HK Tech Index Stabilization & Share Buyback Surge",
+      "fact": "Hong Kong-listed tech leaders accelerated share buyback programs alongside stable Q2 online advertising and cloud computing revenues.",
+      "inference": "Enhanced capital return yields provide a solid valuation floor for the Hang Seng Tech Index despite cautious broader macroeconomic sentiment.",
+      "keyUncertainty": "Sustained consumer spending trajectory in Mainland China and potential shifts in cross-border data policies."
+    },
+    {
+      "title": "Fed Rate Outlook & HK/US Liquidity Dynamics",
+      "fact": "US inflation metrics aligned with target projections, solidifying market consensus for potential interest rate adjustments in upcoming FOMC meetings.",
+      "inference": "Easing yield pressure on US Treasuries supports growth stock valuations and stabilizes liquidity conditions for HK and emerging market equities.",
+      "keyUncertainty": "Unanticipated commodity price volatility or foreign exchange policy shifts from major non-US central banks."
+    }
+  ]
+}
