@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech AI Capex & HK Tech Valuations",
+      "fact": "Major US technology firms signaled continued high capital expenditure on AI infrastructure, while HK-listed Chinese tech leaders increased capital allocation to generative AI and cloud infrastructure.",
+      "inference": "Upstream hardware and semiconductor supply chains retain strong demand tailwinds, but near-term equity re-ratings for software platforms will depend heavily on monetization progress.",
+      "keyUncertainty": "Pace of enterprise AI adoption and potential cross-border technology export control adjustments."
+    },
+    {
+      "title": "Federal Reserve Rate Path & HK Capital Flows",
+      "fact": "Cooling US core inflation data alongside resilient economic indicators reinforced market expectations of imminent Fed interest rate cuts, easing pressure on HK dollar liquidity.",
+      "inference": "A lower yield environment in the US reduces capital outflow risks from Hong Kong equities, favoring high-yield Chinese state-owned enterprises and high-quality tech growth stocks.",
+      "keyUncertainty": "Potential commodity price shocks or sticky service sector inflation delaying the timing or scale of rate cuts."
+    },
+    {
+      "title": "Chinese Electric Vehicle (EV) Export Push & Price Competition",
+      "fact": "Leading Chinese EV manufacturers reported strong monthly delivery figures and accelerated overseas distribution plans in Southeast Asia and Europe amid intense domestic market discounting.",
+      "inference": "Vertical integration and scale advantages will drive market consolidation, benefiting market leaders with robust export capabilities over pure domestic play EV startups.",
+      "keyUncertainty": "Heightened protectionism and prospective tariff hikes on imported Chinese EVs in foreign jurisdictions."
+    },
+    {
+      "title": "HK Property & Discretionary Retail Recovery",
+      "fact": "Hong Kong real estate sales volume showed signs of bottoming out following local policy relaxations, while mainland tourist spending shifted further toward experiential dining and local services.",
+      "inference": "Service-oriented consumer stocks and selective commercial REITs offer stable ground, whereas high-end luxury retail faces subdued top-line growth.",
+      "keyUncertainty": "Trajectory of broader domestic demand and consumer sentiment in Mainland China."
+    }
+  ]
+}
