@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Mega-Cap Tech & AI Infrastructure Spend",
+      "fact": "Major US technology providers reported sustained quarter-over-quarter increases in AI-related capital expenditure, boosting cloud service revenues while putting short-term pressure on operating margins.",
+      "inference": "Upstream semiconductor suppliers and infrastructure vendors maintain strong revenue visibility, though software monetization speeds will determine broader tech valuation support.",
+      "keyUncertainty": "Enterprise ROI timeline for generative AI applications and potential capex rationalization if enterprise adoption slows."
+    },
+    {
+      "title": "Hong Kong Tech & Mainland Internet Recovery",
+      "fact": "Southbound capital inflows into Hong Kong-listed internet platforms accelerated as major players expanded share buyback initiatives and reported stabilizing domestic consumer engagement figures.",
+      "inference": "Valuation multiples for HK-listed internet heavyweights are likely to re-rate upward as capital return yields improve and downside earnings revisions abate.",
+      "keyUncertainty": "Intensity of competitive price promotions in local commerce and the trajectory of broader mainland consumer spending."
+    },
+    {
+      "title": "Federal Reserve Rate Trajectory & Global Capital Flows",
+      "fact": "US inflation indicators moderated in recent prints, driving market expectations higher for an approaching FOMC rate reduction and easing 10-year Treasury yields.",
+      "inference": "Lower risk-free yields support global equity valuations and reduce cost of capital pressure for growth equities across both US and HK markets.",
+      "keyUncertainty": "Persistence of service sector inflation and upcoming non-farm payroll data ahead of the policy vote."
+    }
+  ]
+}
