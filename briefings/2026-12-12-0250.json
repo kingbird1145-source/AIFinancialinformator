@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "HK Tech & AI Hardware Supply Chain",
+      "fact": "Hang Seng Tech Index gained 1.8% today led by semiconductor equipment makers and cloud majors following reports of accelerated enterprise AI infrastructure capex in Greater China.",
+      "inference": "Sustained capital expenditure in localized AI computing infrastructure provides direct revenue support for HK-listed semiconductor equipment vendors and major cloud platforms.",
+      "keyUncertainty": "Potential expansion of cross-border technology export restrictions and geopolitical policy shifts."
+    },
+    {
+      "title": "US Treasury Yields & Federal Reserve Outlook",
+      "fact": "US 10-year Treasury yields eased to 4.12% during Asian trading hours while Wall Street equity futures traded flat to slightly higher ahead of upcoming US inflation releases.",
+      "inference": "Stabilizing bond yields offer short-term valuation relief for mega-cap US growth equities, though investors remain cautious pending macroeconomic data confirmation.",
+      "keyUncertainty": "Persistence of sticky service-sector inflation that could delay anticipated Federal Reserve monetary easing."
+    },
+    {
+      "title": "Mainland Property & HK Banking Sector",
+      "fact": "Selected HK-listed mainland property developers and Chinese state banks recorded modest gains after major domestic lenders committed expanded credit support for approved urban renewal projects.",
+      "inference": "Targeted credit expansion helps reduce immediate credit default risks for qualifying developers, stabilizing asset quality expectations for major Chinese financial institutions.",
+      "keyUncertainty": "Slower-than-expected recovery in primary home sales and consumer confidence across tier-2 and tier-3 cities."
+    }
+  ]
+}
