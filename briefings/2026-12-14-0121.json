@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "HK Tech Giants Accelerate Enterprise AI Monetization",
+      "fact": "Major Hong Kong-listed internet leaders reported a 35% YoY growth in enterprise cloud and AI service revenue for Q2, driven by commercial deployment of domestic LLMs.",
+      "inference": "Expanding high-margin AI software and cloud computing streams will likely offset slowing consumer e-commerce growth and bolster sector operating margins.",
+      "keyUncertainty": "Potential updates to chip export restrictions and rising local infrastructure capital expenditure."
+    },
+    {
+      "title": "US Semiconductor Rally Driven by Next-Gen Datacenter Demand",
+      "fact": "Leading US semiconductor producers secured record multi-billion dollar forward orders for advanced AI accelerators from top-tier hyperscalers.",
+      "inference": "Hyperscaler capital expenditure cycles remain strong, providing sustained revenue visibility across the hardware and Advanced Packaging supply chain.",
+      "keyUncertainty": "Supply constraints in high-bandwidth memory (HBM) packaging and valuation risks under prolonged elevated interest rates."
+    },
+    {
+      "title": "HK EV Sector Gains Momentum via Overseas Expansion",
+      "fact": "Hong Kong-traded EV manufacturers achieved a 40% MoM increase in European and Southeast Asian deliveries while obtaining new city-level L3 autonomous driving test permits.",
+      "inference": "Accelerated global expansion helps offset aggressive domestic price competition, supporting average selling prices and international brand equity.",
+      "keyUncertainty": "Trade policy shifts, potential anti-subsidy tariff adjustments in overseas markets, and regulatory compliance around autonomous vehicle data sovereignty."
+    }
+  ]
+}
