@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "HK Internet Sector & Southbound Capital Inflows",
+      "fact": "Southbound capital via Stock Connect recorded a net inflow of HK$6.2 billion, heavily accumulating shares of Tencent, Meituan, and Alibaba following fresh domestic policy signals supporting consumer trade-in programs.",
+      "inference": "Valuation discounts in Chinese tech giants continue to attract patient domestic liquidity, providing solid downside support and driving a momentum rebound in the Hang Seng Tech Index.",
+      "keyUncertainty": "The speed and magnitude of actual corporate revenue conversion stemming from domestic macro stimulus policies."
+    },
+    {
+      "title": "US AI Hardware & Cloud Capex Outlook",
+      "fact": "Major US cloud hyperscalers reaffirmed elevated capital expenditure guidance dedicated to AI infrastructure, driving gains across semiconductor and server component supply chains during US pre-market trading.",
+      "inference": "Hardware demand remains robust in the near term, insulating leading chipmakers from broader macroeconomic growth slowdown concerns.",
+      "keyUncertainty": "Potential delays in next-generation GPU architecture rollouts and enterprise software monetization pacing."
+    },
+    {
+      "title": "US Monetary Policy & Global Liquidity Spillover",
+      "fact": "US labor market indicators showed mild cooling while inflation expectations anchored, maintaining market pricing for upcoming Federal Reserve interest rate cuts.",
+      "inference": "A softening US Dollar Index and stabilizing Treasury yields are reducing global cost of capital, offering liquidity relief to Asia-Pacific equities and high-yield HK assets.",
+      "keyUncertainty": "Sticky core service inflation and potential commodity price volatility driven by ongoing geopolitical tensions."
+    }
+  ]
+}
