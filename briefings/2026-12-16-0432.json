@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "HK Tech & Chinese Internet Giants",
+      "fact": "The Hang Seng Tech Index rose 1.8% today, led by strong gains in Tencent and Alibaba following reported acceleration in enterprise AI cloud adoption across mainland clients.",
+      "inference": "Monetization of generative AI services is beginning to deliver tangible top-line contributions to major Chinese tech firms, supporting multi-quarter valuation re-ratings.",
+      "keyUncertainty": "Potential price competition in domestic cloud infrastructure and ongoing regulatory compliance oversight."
+    },
+    {
+      "title": "US Semiconductor & AI Infrastructure",
+      "fact": "US chip stocks rallied overnight as major hyperscalers signaled sustained capital expenditure expansion for AI server infrastructure heading into the second half of the year.",
+      "inference": "Upstream semiconductor suppliers and equipment vendors are likely to sustain elevated revenue growth, dampening market fears of a near-term AI capex cliff.",
+      "keyUncertainty": "Advanced packaging capacity constraints and potential updates to cross-border technology export rules."
+    },
+    {
+      "title": "HK Liquidity & High-Yield SOE Shares",
+      "fact": "Southbound net buying via Stock Connect reached HKD 6.2 billion today, heavily concentrated in state-owned telecommunications and energy operators offering attractive dividend yields.",
+      "inference": "Institutional investors continue to utilize high-dividend HK-listed SOEs as core defensive anchors to hedge against macro volatility.",
+      "keyUncertainty": "Fluctuations in the HKD/USD interest rate differential and shift in mainland retail investor fund flows."
+    },
+    {
+      "title": "US Macro Policy & Valuation Constraints",
+      "fact": "S&P 500 futures traded in a narrow range ahead of upcoming US inflation print, while Federal Reserve commentary reaffirmed a cautious, data-dependent policy stance.",
+      "inference": "Multiple expansion across mid-cap US equities may remain constrained until monetary easing delivers tangible relief to borrowing costs.",
+      "keyUncertainty": "Core inflation remaining stickier than expected, delaying the anticipated interest rate reduction cycle."
+    }
+  ]
+}
