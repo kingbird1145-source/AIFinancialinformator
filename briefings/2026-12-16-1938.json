@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Semiconductor & AI Infrastructure",
+      "fact": "Major US tech megacaps announced increased capital expenditure plans focused on next-generation AI hardware during Q2 reporting, driving intraday gains in semiconductor equipment manufacturers.",
+      "inference": "Robust hardware demand sustains premium valuations for chip suppliers, though rising CapEx continues to weigh on net margins for cloud platforms.",
+      "keyUncertainty": "Potential tightening of trade restrictions on advanced chips and long-term ROI realization on enterprise AI adoption."
+    },
+    {
+      "title": "HK Internet & E-commerce Platforms",
+      "fact": "Hong Kong-listed tech leaders expanded their daily share repurchases following Q2 operational updates that showed stabilizing user retention and growing cross-border e-commerce revenue.",
+      "inference": "Accelerated capital return programs through dividends and repurchases establish a valuation floor, helping offset slow domestic retail consumption.",
+      "keyUncertainty": "Heightened price competition across domestic delivery channels and promotional spending erosion on margins."
+    },
+    {
+      "title": "Fed Rate Expectations & HK Financials",
+      "fact": "U.S. inflation metrics cooled in line with projections, cementing market expectations for a 25 bps interest rate reduction at the upcoming FOMC meeting.",
+      "inference": "Declining US Treasury yields relieve borrowing cost pressures on HK-listed real estate trusts and high-yield dividend stocks while improving emerging market capital inflows.",
+      "keyUncertainty": "Unexpected resilience in US non-farm payroll data leading to hawkish Fed commentary."
+    }
+  ]
+}
