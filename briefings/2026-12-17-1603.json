@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Semiconductor & AI Infrastructure",
+      "fact": "Major US cloud hyperscalers expanded capital expenditure guidance for AI server deployments, fueling strong order volumes for advanced GPU hardware and high-bandwidth memory suppliers.",
+      "inference": "Sustained capex commitments underpin valuation premiums for primary AI hardware leaders and upstream packaging equipment providers across US and linked regional supply chains.",
+      "keyUncertainty": "Risk of supply constraints in advanced packaging bottlenecking short-term delivery capacity, alongside evolving trade compliance rules."
+    },
+    {
+      "title": "Hong Kong Internet & Platform Economy",
+      "fact": "The Hang Seng Tech Index saw increased Southbound net inflows following positive signals from major platforms regarding AI commercialization and operational margin expansion.",
+      "inference": "Institutional capital is re-engaging with high-conviction HK platform leaders as cost optimizations yield improved earnings visibility and buyback activity supports floor valuations.",
+      "keyUncertainty": "Pace of broader consumer macroeconomic recovery in mainland domestic retail and digital advertising spend."
+    },
+    {
+      "title": "Global Macro & Fed Monetary Policy Trajectory",
+      "fact": "Latest US inflation and labor market metrics print near consensus expectations, sustaining trader bets on upcoming interest rate reductions by the Federal Reserve.",
+      "inference": "A easing liquidity backdrop generally expands valuation multiples for growth-heavy US equity benchmarks while mitigating currency pressure on HK-dollar peg dynamics.",
+      "keyUncertainty": "Potential sticky trends in services sector core inflation or sudden commodity price shocks altering the rate cut timeline."
+    }
+  ]
+}
