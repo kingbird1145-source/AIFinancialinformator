@@ -1,0 +1,34 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Tech Mega-Caps & AI Infrastructure Spending",
+      "fact": "Major US technology giants increased capital expenditure guidance for AI server infrastructure, driving revenue surges across semiconductor equipment and liquid cooling suppliers.",
+      "inference": "High capital investment sustains strong short-term revenue momentum for hardware vendors, though tech valuation sustainability relies heavily on software monetization progress.",
+      "keyUncertainty": "Enterprise AI adoption timelines and potential supply constraints in advanced packaging capacity."
+    },
+    {
+      "title": "HK Listed Tech Giants Acceleration of Capital Returns",
+      "fact": "Leading Hong Kong-listed internet platforms announced expanded share buyback initiatives and increased dividend payouts following steady quarterly cash flow generation.",
+      "inference": "Aggressive shareholder return programs establish a strong valuation floor and attract continuous Southbound capital inflows via Stock Connect.",
+      "keyUncertainty": "Pace of mainland consumer spending recovery and potential shifts in global institutional capital allocation."
+    },
+    {
+      "title": "US Monetary Policy Expectations & Yield Curve Dynamics",
+      "fact": "Cooling US inflation metrics boosted expectations for incoming Federal Reserve rate cuts, resulting in a pull-back of 10-year US Treasury yields.",
+      "inference": "Easing risk-free rates relieve valuation pressures on growth equities and support a broader market rally across both US and emerging market assets.",
+      "keyUncertainty": "Potential persistent stickiness in service-sector inflation and global commodity price volatility."
+    },
+    {
+      "title": "HK High-Dividend State-Owned Enterprises (SOEs)",
+      "fact": "Hong Kong-listed energy and telecom majors outperformed the broader market, supported by strong defensive fund flows and stable balance sheet performance.",
+      "inference": "Investors maintain a strong preference for high-yield defensive assets to hedge against macroeconomic uncertainly and currency fluctuations.",
+      "keyUncertainty": "Fluctuations in underlying international commodity benchmarks and sector-specific policy adjustments."
+    }
+  ]
+}
