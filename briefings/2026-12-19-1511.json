@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech AI Infrastructure Capex Expansion",
+      "fact": "Major US cloud hyperscalers reported continued double-digit growth in AI capital expenditures, increasing commitments toward next-generation chip hardware and high-density datacenters.",
+      "inference": "Sustained capex spend reinforces strong revenue visibility for AI hardware and semiconductor supply chain leaders, offering underlying support for US tech indices.",
+      "keyUncertainty": "Bottlenecks in regional utility grid capacity and potential margin compression if enterprise AI monetisation lags capex pace."
+    },
+    {
+      "title": "HK Tech Index Rebound & EV Sector Outperformance",
+      "fact": "The Hang Seng Tech Index rebounded strongly today, driven by solid monthly delivery figures from leading EV manufacturers and robust cash-flow reports from internet platform giants.",
+      "inference": "Southbound capital via Stock Connect continues to accumulate high-conviction Chinese tech and automotive assets, lifting valuations from historic lows.",
+      "keyUncertainty": "Evolving international trade policy risks and potential non-tariff trade barriers in overseas markets."
+    },
+    {
+      "title": "Federal Reserve Rate Outlook & Yield Softening",
+      "fact": "Macroeconomic data showed a gradual cooling in US wage growth alongside stabilizing core PCE price index trends.",
+      "inference": "Moderating inflation metrics support expectations of a favorable rate path, easing liquidity pressures for growth equities across both US and Hong Kong capital markets.",
+      "keyUncertainty": "Sticky core service inflation rates and geopolitical supply shocks impacting commodity prices."
+    }
+  ]
+}
