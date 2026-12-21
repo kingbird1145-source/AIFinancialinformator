@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Tech & Semiconductor AI Capex Momentum",
+      "fact": "Major US cloud providers reported sustained double-digit growth in AI infrastructure capital expenditures alongside strong TSMC revenue guidance.",
+      "inference": "Short-to-medium term earnings support remains robust for hardware supply chains across both US equity indices and Hong Kong-listed tech suppliers.",
+      "keyUncertainty": "Potential delays in software monetization cycles and tightening semiconductor export control policies."
+    },
+    {
+      "title": "HK Internet Platform Buyback Acceleration",
+      "fact": "Leading Hong Kong-listed internet majors accelerated daily share repurchase programs following Q2 performance announcements.",
+      "inference": "Aggressive buyback activities provide downside support for sector valuation multiples and reflect management confidence in core cash flows.",
+      "keyUncertainty": "Pace of domestic consumer recovery and ongoing price competition in logistics and cloud segments."
+    },
+    {
+      "title": "US Federal Reserve Rate Cut Outlook",
+      "fact": "Latest US inflation metrics printed below consensus, raising market expectations for near-term Fed policy easing and lowering 10-year Treasury yields.",
+      "inference": "Declining yield pressures improve growth stock valuations globally and enhance capital inflow prospects for Hong Kong equities.",
+      "keyUncertainty": "Potential inflationary re-acceleration stemming from energy market volatility or global supply chain frictions."
+    }
+  ]
+}
