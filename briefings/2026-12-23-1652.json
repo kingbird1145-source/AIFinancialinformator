@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "Semiconductor & AI Infrastructure",
+      "fact": "Major US cloud hyperscalers expanded capital expenditures on AI hardware, driving positive momentum across HK-listed supply chain component suppliers.",
+      "inference": "Sustained high-performance computing infrastructure demand underpins valuation resilience for upstream technology hardware sectors.",
+      "keyUncertainty": "Cross-border technology export control shifts and potential supply bottlenecks for advanced packaging."
+    },
+    {
+      "title": "Hong Kong Platform Economy & Corporate Capital Management",
+      "fact": "Leading Hong Kong internet heavyweights executed continuous multi-million dollar daily share repurchase plans to stabilize equity valuations.",
+      "inference": "Aggressive management buybacks establish a structural floor for benchmark HK tech indices during market consolidation.",
+      "keyUncertainty": "Pace of mainland Chinese retail consumer demand recovery and price competition across local services."
+    },
+    {
+      "title": "US Macroeconomic Policy & Treasury Yield Trajectory",
+      "fact": "Moderating US inflation metrics and softening labor market indicators led rate futures to price in higher probability of upcoming Federal Reserve monetary easing.",
+      "inference": "Easing benchmark Treasury yields lower equity cost of capital, offering valuation support for high-duration growth assets.",
+      "keyUncertainty": "Potential sticky service sector inflation delaying the timing or scale of central bank rate cuts."
+    }
+  ]
+}
