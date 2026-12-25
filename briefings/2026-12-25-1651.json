@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Big Tech & AI Infrastructure Momentum",
+      "fact": "Overnight US tech stocks rallied led by semiconductor manufacturers and cloud providers following stronger-than-expected enterprise AI capital expenditure guidance from major hyperscalers.",
+      "inference": "Sustained high capex commitments confirm near-term demand resilience across advanced semiconductor supply chains, supporting valuations for hardware leaders.",
+      "keyUncertainty": "Risk of margin compression if enterprise monetization of end-user AI software lags behind aggressive infrastructure spending."
+    },
+    {
+      "title": "HK Internet Sector & Southbound Capital Inflows",
+      "fact": "The Hang Seng Tech Index gained momentum as net Southbound capital inflows reached a multi-week high, heavily concentrated in major platform operators and gaming giants.",
+      "inference": "Improving free cash flow generation and continuous aggressive share buyback programs are attracting consistent mainland institutional allocations into HK-listed tech.",
+      "keyUncertainty": "Pace of broader macroeconomic recovery in mainland retail consumption and potential shifting sentiment in foreign capital flows."
+    },
+    {
+      "title": "Chinese EV Sector & Global Supply Chain",
+      "fact": "Leading domestic electric vehicle manufacturers reported steady growth in overseas shipments for July while domestic price competition showed signs of temporary stabilization.",
+      "inference": "Market share expansion in emerging non-EU international markets is helping offset regional tariff headwinds, stabilizing gross operating margins for top-tier EV brands.",
+      "keyUncertainty": "Potential escalation of foreign trade protectionist policies and volatility in upstream battery raw material pricing."
+    }
+  ]
+}
