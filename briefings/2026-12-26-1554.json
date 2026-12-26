@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US & HK AI Hardware Supply Chain",
+      "fact": "Leading US hyperscalers reaffirmed elevated capital expenditure commitments for AI infrastructure during mid-year earnings previews, driving renewed buying interest in semiconductor equipment manufacturers and optical transceiver vendors across US and HK markets.",
+      "inference": "Upstream hardware suppliers are positioned to sustain high revenue visibility through H2 2026, offsetting soft performance in traditional consumer electronics segments.",
+      "keyUncertainty": "Potential supply chain bottlenecks in advanced packaging (CoWoS) capacity and power grid constraints for new data center deployments."
+    },
+    {
+      "title": "Hong Kong Internet & Platform Economy",
+      "fact": "Major Hong Kong-listed tech platforms demonstrated margin expansion in core e-commerce and local service operations following disciplined subsidy rationalization during summer promotional campaigns.",
+      "inference": "Platform operators are transitioning from user acquisition competition to profitability optimization, supporting valuation rerating for major Hang Seng Tech Index constituents.",
+      "keyUncertainty": "Overall domestic consumer spending momentum and potential platform fee adjustments under updated regional regulatory guidance."
+    },
+    {
+      "title": "US Macro Policy & HK High-Dividend Assets",
+      "fact": "Recent US inflation prints indicated steady disinflation, solidifying market consensus for a Federal Reserve monetary easing path later in Q3 and easing pressure on global yields.",
+      "inference": "Lower Treasury yields improve liquidity conditions for emerging markets and increase the relative yield attraction of Hong Kong state-owned enterprise (SOE) high-dividend stocks.",
+      "keyUncertainty": "Unexpected resilience in US service sector inflation or shifts in Federal Reserve FOMC dot plot projections."
+    }
+  ]
+}
