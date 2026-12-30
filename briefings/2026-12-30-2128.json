@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Tech & AI Infrastructure Capex",
+      "fact": "Major US cloud hyperscalers reported quarterly earnings with AI-related capital expenditures increasing by over 25% year-over-year, beating consensus expectations.",
+      "inference": "Upstream semiconductor, data center cooling, and chip supply chains remain well-positioned for sustained order growth, reinforcing tech leadership in US markets.",
+      "keyUncertainty": "Monetization pace of consumer-facing AI products and potential margin compression if infrastructure spending outpaces revenue growth."
+    },
+    {
+      "title": "Hong Kong Internet & E-Commerce Sector",
+      "fact": "The Hang Seng Tech Index gained 1.8% today, driven by strong Southbound net inflows exceeding HKD 4.5 billion targeting major platform economy leaders.",
+      "inference": "Valuation expansion for HK-listed internet heavyweights is gaining momentum as institutional capital seeks high-beta recovery plays amid domestic policy support.",
+      "keyUncertainty": "Near-term sustainability of Southbound capital inflows and pending macro retail consumption data releases from Mainland China."
+    },
+    {
+      "title": "US Federal Reserve Rate Cut Outlook & Bond Yields",
+      "fact": "US core PCE inflation data tracked inline with market estimates, keeping futures market probability for an autumn Fed rate cut above 70%.",
+      "inference": "Moderating Treasury yields provide a favorable liquidity backdrop for global risk assets, lowering discount rate pressure on growth equities across HK and US markets.",
+      "keyUncertainty": "Geopolitical friction impact on energy prices and potential supply chain disruptions reigniting inflation risk."
+    }
+  ]
+}
