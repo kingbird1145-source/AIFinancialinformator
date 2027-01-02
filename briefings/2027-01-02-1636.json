@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-07-24T17:44:00+08:00",
+  "coverageWindow": {
+    "start": "2026-07-24T08:00:00+08:00",
+    "end": "2026-07-24T17:44:00+08:00"
+  },
+  "timezone": "Asia/Hong_Kong",
+  "marketLayer": [
+    {
+      "title": "US Semiconductor & AI Infrastructure Capex",
+      "fact": "Major US tech hardware manufacturers and chipmakers reported strong quarterly guidance, citing sustained enterprise demand for AI servers and advanced packaging.",
+      "inference": "Capital expenditure in the AI supply chain remains resilient, providing strong fundamental support for US tech equities and related HK supply chain partners.",
+      "keyUncertainty": "Monetization pace of enterprise AI software applications and elevated valuation multiples across mega-cap tech stocks."
+    },
+    {
+      "title": "HK Tech & E-Commerce Sector Margin Stabilization",
+      "fact": "Leading Chinese internet and e-commerce giants listed in Hong Kong signaled a strategic shift from aggressive price subsidies toward operational efficiency and ecosystem monetization.",
+      "inference": "Evolving competitive dynamics could reduce margin compression in H2, encouraging valuation recovery for oversold Hang Seng Tech Index constituents.",
+      "keyUncertainty": "Trajectory of mainland consumer spending recovery and potential secondary-listing liquidity shifts."
+    },
+    {
+      "title": "Fed Policy Expectations and HK Liquidity Conditions",
+      "fact": "US Federal Reserve officials reiterated a data-dependent rate path while Hong Kong Interbank Offered Rates (HIBOR) trended lower across 1-month and 3-month tenors.",
+      "inference": "Easing local borrowing costs provides marginal liquidity relief to HK property developers and high-dividend state-owned enterprise (SOE) stocks.",
+      "keyUncertainty": "Persistence of US core inflation data and potential foreign exchange volatility impacting capital flows."
+    }
+  ]
+}
